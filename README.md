@@ -244,7 +244,7 @@ The rule that decides whether to interrupt you is a pure function over the sessi
 
 ## Platform matrix
 
-Every platform compiles all 16 Go packages cleanly with `CGO_ENABLED=0`. The overlay binary is **4.56 MiB** (4,783,616 bytes) on Win64. Details and measurement methods: [docs/PLATFORMS.md](docs/PLATFORMS.md).
+Every platform compiles all 16 Go packages cleanly with `CGO_ENABLED=0`. The overlay binary is **4.58 MiB** (4,805,120 bytes) on Win64. Details and measurement methods: [docs/PLATFORMS.md](docs/PLATFORMS.md).
 
 | Platform | Window &amp; text engine | Local endpoint | System integration | Settings &amp; audio |
 |---|---|---|---|---|
@@ -487,7 +487,7 @@ ai-terminal-pet --doctor
 
 ### 全平台矩阵
 
-三个系统全部以 `CGO_ENABLED=0` 通过 16 个 Go 包的构建；Win64 上的浮窗本体是 **4.56 MiB**（4,783,616 B）。逐项实测方法与边界见 [docs/PLATFORMS.md](docs/PLATFORMS.md)，矩阵表与英文版一致。
+三个系统全部以 `CGO_ENABLED=0` 通过 16 个 Go 包的构建；Win64 上的浮窗本体是 **4.58 MiB**（4,805,120 B）。逐项实测方法与边界见 [docs/PLATFORMS.md](docs/PLATFORMS.md)，矩阵表与英文版一致。
 
 ### 验证到什么程度 —— 以及哪些没有
 
@@ -520,3 +520,7 @@ ai-terminal-pet --doctor
 ### 开源协议与依赖致谢
 
 本项目基于 [MIT](LICENSE) 开源；全部 Go 第三方依赖均静态编入且保持零 cgo：[`github.com/Microsoft/go-winio`](https://github.com/Microsoft/go-winio) (MIT)、[`github.com/lxn/win`](https://github.com/lxn/win) (BSD-3-Clause)、[`github.com/ebitengine/purego`](https://github.com/ebitengine/purego) (Apache-2.0)、[`github.com/jezek/xgb`](https://github.com/jezek/xgb) (BSD-3-Clause)、[`golang.org/x/image`](https://pkg.go.dev/golang.org/x/image) 与 [`golang.org/x/sys`](https://pkg.go.dev/golang.org/x/sys) (BSD-3-Clause)。
+
+## Directory authorization
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.

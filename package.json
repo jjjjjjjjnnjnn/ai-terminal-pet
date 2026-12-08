@@ -2,7 +2,7 @@
   "name": "dsh-ai-terminal-pet",
   "version": "1.2.37",
   "private": true,
-  "description": "Marketplace shim: the DSH plugin lives in packages/dsh-ai-terminal-pet, and this manifest lets a repository-URL install resolve to it.",
+  "description": "Always-on-top 56px overlay panel tracking DeepSeek Harness, Claude Code, OpenCode, and Antigravity sessions locally with zero telemetry.",
   "license": "MIT",
   "main": "./packages/dsh-ai-terminal-pet/lib/index.js",
   "exports": {
