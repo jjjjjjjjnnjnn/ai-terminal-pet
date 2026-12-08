@@ -524,3 +524,11 @@ ai-terminal-pet --doctor
 ## Directory authorization
 
 This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) *(status: OSS application pending as of `pet-v1.0.24`; current Windows release binaries are unsigned — verify against `SHA256SUMS.txt` until signed releases are announced)*.
+
+- **Committers and reviewers**: [jjjjjjjjnnjnn](https://github.com/jjjjjjjjnnjnn) (repository owner)
+- **Approvers**: [jjjjjjjjnnjnn](https://github.com/jjjjjjjjnnjnn) (repository owner)
+- **Privacy policy**: This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
