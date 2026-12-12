@@ -527,7 +527,7 @@ This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repos
 
 ## Code signing policy
 
-Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) *(status: OSS application pending as of `pet-v1.0.24`; current Windows release binaries are unsigned — verify against `SHA256SUMS.txt` until signed releases are announced)*.
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) *(status: initial OSS application deferred on `2026-12-09` pending stronger external visibility signals — planning reapplication once public adoption milestones are met; current Windows release binaries (`pet-v1.0.24`) remain unsigned, so verify against `SHA256SUMS.txt` until signed releases are announced)*.
 
 - **Committers and reviewers**: [jjjjjjjjnnjnn](https://github.com/jjjjjjjjnnjnn) (repository owner)
 - **Approvers**: [jjjjjjjjnnjnn](https://github.com/jjjjjjjjnnjnn) (repository owner)
